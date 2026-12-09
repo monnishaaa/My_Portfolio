@@ -51,7 +51,7 @@ The project structure may vary depending on the assets included in the repositor
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/YOUR-USERNAME/my-portfolio.git
+   git clone https://github.com/monnishaaa/my-portfolio.git
    ```
 
 2. Navigate to the project directory:
