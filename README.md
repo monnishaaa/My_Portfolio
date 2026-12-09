@@ -39,9 +39,7 @@ my-portfolio/
 ├── index.html
 ├── style.css
 ├── resume.pdf
-├── README.md
-└── assets/
-    └── images/
+└── README.md
 ```
 
 The project structure may vary depending on the assets included in the repository.
